@@ -61,6 +61,9 @@ table{width:100%;border-collapse:collapse;background:var(--surface);border-radiu
    widths they crushed into per-character strips. Give the table a floor
    width and let .tablebox scroll sideways instead — no data is hidden. */
 .freetable{min-width:660px}
+/* Window #191: the /removed/ date column ("First noticed gone", e.g.
+   2026-11-27) wrapped to two lines at 390px. Keep the date on one line. */
+.rdate{white-space:nowrap}
 th,td{padding:10px 12px;text-align:left;border-bottom:.5px solid var(--line);vertical-align:top}
 th{background:var(--surface2);color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
 tr:last-child td{border-bottom:none}
